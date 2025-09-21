@@ -1,0 +1,21 @@
+Top Stories on Hacker News:
+
+1. LLM Inevitabilism
+   URL: https://tomrenner.com/posts/llm-inevitabilism/
+   Points: 985 | Author: SwoopsFromAbove | Comments: 900
+
+2. Show HN: I built this to talk Danish to my girlfriend – works with any language
+   URL: https://menerdu.vercel.app/
+   Points: 72 | Author: lil_csom | Comments: 34
+
+3. Apple's MLX adding CUDA support
+   URL: https://github.com/ml-explore/mlx/pull/1983
+   Points: 454 | Author: nsagent | Comments: 161
+
+4. Kiro: A new agentic IDE
+   URL: https://kiro.dev/blog/introducing-kiro/
+   Points: 920 | Author: QuinnyPig | Comments: 391
+
+5. LIGO detects most massive black hole merger to date
+   URL: https://www.caltech.edu/about/news/ligo-detects-most-massive-black-hole-merger-to-date
+   Points: 309 | Author: Eduard | Comments: 163
