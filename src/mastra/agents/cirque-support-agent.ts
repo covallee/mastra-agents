@@ -11,10 +11,10 @@ const vectorQueryTool = createVectorQueryTool({ vectorStoreName: "pgVector", ind
 // Create a specialized memory configuration for the learning assistant
 const cirqueSupportMemory = new Memory({
     storage: new LibSQLStore({
-        url: "file:../../memory.db",
+        url: "file:cirque-support.db",
     }),
     vector: new LibSQLVector({
-        connectionUrl: "file:../../vector.db",
+        connectionUrl: "file:cirque-support-vector.db",
     }),
     embedder: openai.embedding("text-embedding-3-small"),
     options: {

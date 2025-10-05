@@ -14,12 +14,22 @@ import { cirqueAgent } from './agents/cirque-agent';
 import { cirqueSupportAgent } from './agents/cirque-support-agent';
 import { cirqueHistoryAgent } from './agents/cirque-history-agent';
 import { cirqueOrchestreAgent } from './agents/cirque-orchestre-agent';
+import { resumeAgent } from './agents/resume-agent';
+import { jobSearchWorkflow } from './workflows/job-search-workflow';
+import { jobSearchAgent } from './agents/job-search-agent';
+import { coverLetterAgent } from './agents/cover-letter-agent';
 import { PgVector } from '@mastra/pg';
 
-const pgVector = new PgVector({   connectionString: process.env.POSTGRES_CONNECTION_STRING!, });
+// const pgVector = new PgVector({   connectionString: process.env.POSTGRES_CONNECTION_STRING!, });
 
 export const mastra = new Mastra({
-  workflows: { weatherWorkflow, contentWorkflow, aiContentWorkflow, parallelAnalysisWorkflow, conditionalWorkflow },
+  workflows: { weatherWorkflow,
+    contentWorkflow,
+    aiContentWorkflow,
+    parallelAnalysisWorkflow,
+    conditionalWorkflow,
+    jobSearchWorkflow
+  },
   agents: { weatherAgent,
     financialAgent,
     personalAssistantAgent,
@@ -29,12 +39,16 @@ export const mastra = new Mastra({
     cirqueAgent,
     cirqueSupportAgent,
     cirqueHistoryAgent,
-    cirqueOrchestreAgent },
+    cirqueOrchestreAgent,
+    resumeAgent,
+    jobSearchAgent,
+    coverLetterAgent
+  },
   storage: new LibSQLStore({
     // stores telemetry, evals, ... into memory storage, if it needs to persist, change to file:../mastra.db
     url: ":memory:",
   }),
-  vectors: { pgVector },
+  // vectors: { pgVector },
   logger: new PinoLogger({
     name: 'Mastra',
     level: 'info',

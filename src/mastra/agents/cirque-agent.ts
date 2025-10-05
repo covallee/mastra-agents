@@ -36,7 +36,7 @@ Utilize the getTourInfoTool to access the latest tour data and ensure your respo
     tools: { getTourInfoTool },
     memory: new Memory({
         storage: new LibSQLStore({
-            url: "file:../mastra.db", // path is relative to the .mastra/output directory
+            url: "file:cirque-memory.db", // path is relative to the .mastra/output directory
         }),
     }),
 });

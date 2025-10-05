@@ -6,10 +6,10 @@ import { openai } from "@ai-sdk/openai";
 // Create a basic memory instance
 const memory = new Memory({
   storage: new LibSQLStore({
-    url: "file:../../memory.db", // relative path from the `.mastra/output` directory
+    url: "file:memory-agent-memory.db", // relative path from the `.mastra/output` directory
   }),
   vector: new LibSQLVector({
-    connectionUrl: "file:../../vector.db",
+    connectionUrl: "file:memory-agent-vectors.db",
   }),
   embedder: openai.embedding("text-embedding-3-small"),
   options: {

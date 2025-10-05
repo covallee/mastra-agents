@@ -6,9 +6,9 @@ export const mcp = new MCPClient({
       zapier: {
         url: new URL(process.env.ZAPIER_MCP_URL || "")
       },
-      github: {
-        url: new URL(process.env.COMPOSIO_MCP_GITHUB || "")
-      },
+      // github: {
+      //   url: new URL(process.env.COMPOSIO_MCP_GITHUB || "")
+      // },
       hackernews: {
         command: "npx",
         args: ["-y", "@devabdultech/hn-mcp-server"],
@@ -18,7 +18,7 @@ export const mcp = new MCPClient({
         args: [
             "-y",
           "@modelcontextprotocol/server-filesystem",
-          "/Users/cvallee/Desktop/Code/my-mastra-app/notes",
+          "/Users/cvallee/Desktop/Code/mastra-agents/notes",
         ],
       },
     }

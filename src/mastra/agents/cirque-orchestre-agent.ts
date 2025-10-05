@@ -9,10 +9,10 @@ import { LibSQLVector } from "@mastra/libsql";
 
 const memory = new Memory({
     storage: new LibSQLStore({
-        url: "file:../mastra.db", // path is relative to the .mastra/output directory
+        url: "file:cirque-orchestre-agent-memory.db", // path is relative to the .mastra/output directory
     }),
     vector: new LibSQLVector({
-        connectionUrl: "file:../mastra.db",
+        connectionUrl: "file:cirque-orchestre-agent-vectors.db", // path is relative to the .mastra/output directory
     }),
     embedder: openai.embedding("text-embedding-3-small"),
     options: {

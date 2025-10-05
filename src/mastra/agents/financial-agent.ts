@@ -40,7 +40,7 @@ SUCCESS CRITERIA
   tools: { getTransactionsTool },
   memory: new Memory({
     storage: new LibSQLStore({
-      url: "file:../../memory.db", // local file-system database. Location is relative to the output directory `.mastra/output`
+      url: "file:financial-agent-memory.db", // local file-system database. Location is relative to the output directory `.mastra/output`
     }),
   }),
 });

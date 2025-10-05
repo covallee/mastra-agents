@@ -6,10 +6,10 @@ import { LibSQLStore, LibSQLVector } from "@mastra/libsql";
 // Create a specialized memory configuration for the learning assistant
 const learningMemory = new Memory({
   storage: new LibSQLStore({
-    url: "file:../../memory.db",
+    url: "file:learning-agent-memory.db", // relative path from the `.mastra/output` directory
   }),
   vector: new LibSQLVector({
-    connectionUrl: "file:../../vector.db",
+    connectionUrl: "file:learning-agent-vectors.db",
   }),
   embedder: openai.embedding("text-embedding-3-small"),
   options: {

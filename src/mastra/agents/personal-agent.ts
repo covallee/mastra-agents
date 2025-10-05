@@ -6,10 +6,10 @@ import { mcp } from "../mcp/mcp-client";
 
 const memory = new Memory({
     storage: new LibSQLStore({
-      url: "file:../../memory.db",
+      url: "file:personal-agent-memory.db", // path is relative to the .mastra/output directory
     }),
     vector: new LibSQLVector({
-      connectionUrl: "file:../../memory.db",
+      connectionUrl: "file:personal-agent-vectors.db",
     }),
     embedder: openai.embedding("text-embedding-3-small"),
     options: {
