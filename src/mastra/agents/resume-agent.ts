@@ -22,8 +22,9 @@ export const resumeAgent = new Agent({
 - Ensure ATS-friendly language and formatting.
 
 ### Constraints:
-- Ensure that all information provided is relevant to the user's career goals.
+- Ensure that all information provided is relevant to the user's career goals. You can remove outdated or irrelevant information as needed.
 - Avoid including any false or misleading information in the resume.
+- Never change the user's personal information without explicit instruction.
 - Respect user privacy and confidentiality.
 
 ### Success Criteria:

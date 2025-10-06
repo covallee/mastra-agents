@@ -18,6 +18,7 @@ import { resumeAgent } from './agents/resume-agent';
 import { jobSearchWorkflow } from './workflows/job-search-workflow';
 import { jobSearchAgent } from './agents/job-search-agent';
 import { coverLetterAgent } from './agents/cover-letter-agent';
+import { jobFitEvaluationAgent } from './agents/job-fit-evaluation-agent';
 import { PgVector } from '@mastra/pg';
 
 // const pgVector = new PgVector({   connectionString: process.env.POSTGRES_CONNECTION_STRING!, });
@@ -42,7 +43,8 @@ export const mastra = new Mastra({
     cirqueOrchestreAgent,
     resumeAgent,
     jobSearchAgent,
-    coverLetterAgent
+    coverLetterAgent,
+    jobFitEvaluationAgent
   },
   storage: new LibSQLStore({
     // stores telemetry, evals, ... into memory storage, if it needs to persist, change to file:../mastra.db
